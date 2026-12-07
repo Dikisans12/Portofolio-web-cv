@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diki Septiadi — Portofolio Profesional | S1 Sistem Komputer</title>
+  <meta name="description" content="Portofolio profesional Diki Septiadi — Lulusan S1 Sistem Komputer IIB Darmajaya (IPK 3,81/4,00). Siap berkontribusi di bidang IT Support, Teknisi Jaringan, IoT, Administrasi, dan Operasional." />
+  <meta name="author" content="Diki Septiadi" />
+  <meta name="theme-color" content="#F7F5F0" />
+  <link rel="icon" type="image/svg+xml" href="assets/logo-ds.svg" />
+  <link rel="shortcut icon" href="assets/logo-ds.svg" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Diki Septiadi — Portofolio Profesional" />
+  <meta property="og:description" content="Lulusan S1 Sistem Komputer IIB Darmajaya (IPK 3,81/4,00) · Teknisi Madya Jaringan Komputer (LSP) · IoT, IT Support & Administrasi Operasional." />
+  <meta property="og:image" content="assets/diki-portrait.jpg" />
+
+  <!-- Typography: Newsreader (Editorial Serif) + Plus Jakarta Sans (Body/UI) + JetBrains Mono (Data/Index) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Prevent theme flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('ds_theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Diki Septiadi",
+    "email": "mailto:dikyseptiadi5@gmail.com",
+    "telephone": "+62895610116068",
+    "jobTitle": "Lulusan S1 Sistem Komputer — IT Support, Jaringan, IoT & Administrasi Operasional",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Bandar Lampung",
+      "addressRegion": "Lampung",
+      "addressCountry": "ID"
+    },
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Institut Informatika dan Bisnis Darmajaya"
+      },
+      {
+        "@type": "EducationalOrganization",
+        "name": "SMK Negeri 1 Bandar Lampung"
+      }
+    ],
+    "knowsLanguage": ["Indonesian", "English"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#konten-utama">Langsung ke konten utama</a>
+
+  <!-- Top Navigation Masthead -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#profil" class="brand" aria-label="Diki Septiadi - Kembali ke atas">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="brand-svg" viewBox="0 0 48 48" width="42" height="42" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path class="logo-corner" d="M37.6 3 H41.5 A3.5 3.5 0 0 1 45 6.5 V10.4 Z" />
+            <path class="logo-body" d="M7.5 3 H34.2 L45 13.8 V40.5 A4.5 4.5 0 0 1 40.5 45 H7.5 A4.5 4.5 0 0 1 3 40.5 V7.5 A4.5 4.5 0 0 1 7.5 3 Z" />
+            <path class="logo-frame" d="M8.5 5.5 H33.1 L42.5 14.9 V39.5 A3 3 0 0 1 39.5 42.5 H8.5 A3 3 0 0 1 5.5 39.5 V8.5 A3 3 0 0 1 8.5 5.5 Z" stroke-width="1" />
+            <g class="logo-glyphs">
+              <path fill-rule="evenodd" d="M8.6 13 H14.8 C20.1 13 22.8 16.4 22.8 22 C22.8 27.6 20.1 31 14.8 31 H8.6 V29.5 H10.1 V14.5 H8.6 Z M13.2 14.9 V29.1 H14.7 C18.1 29.1 19.5 26.5 19.5 22 C19.5 17.5 18.1 14.9 14.7 14.9 Z" />
+              <path d="M37.4 15.5 C36.6 13.6 34.5 12.6 31.7 12.6 C28.1 12.6 25.6 14.7 25.6 17.6 C25.6 20.4 27.5 21.8 30.7 22.6 L32.6 23.1 C34.7 23.6 35.5 24.6 35.5 26.1 C35.5 28.0 33.9 29.2 31.5 29.2 C29.1 29.2 27.4 28.2 26.7 26.4 L24.9 27.4 C25.9 30.0 28.3 31.4 31.7 31.4 C35.6 31.4 38.4 29.3 38.4 26.0 C38.4 23.0 36.6 21.4 33.2 20.6 L31.2 20.1 C29.2 19.6 28.4 18.7 28.4 17.3 C28.4 15.6 29.8 14.6 31.8 14.6 C33.7 14.6 35.0 15.4 35.6 16.8 Z" />
+            </g>
+            <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path class="logo-prompt" d="M9.8 35.4 L11.8 37.2 L9.8 39.0" stroke-width="1.35" />
+              <line class="logo-trace" x1="14.5" y1="37.2" x2="32.2" y2="37.2" stroke-width="1.15" />
+              <circle class="logo-node-ring" cx="36.2" cy="37.2" r="3.1" stroke-width="1" />
+            </g>
+            <circle class="logo-node" cx="36.2" cy="37.2" r="1.7" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Diki Septiadi</span>
+          <span class="brand-role">S1 Sistem Komputer &middot; Bandar Lampung</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a href="#profil" class="nav-link is-active" data-section="profil"><span class="nav-idx">01</span>Profil</a></li>
+          <li><a href="#pengalaman" class="nav-link" data-section="pengalaman"><span class="nav-idx">02</span>Pengalaman</a></li>
+          <li><a href="#proyek" class="nav-link" data-section="proyek"><span class="nav-idx">03</span>Proyek</a></li>
+          <li><a href="#sertifikasi" class="nav-link" data-section="sertifikasi"><span class="nav-idx">04</span>Sertifikasi</a></li>
+          <li><a href="#kompetensi" class="nav-link" data-section="kompetensi"><span class="nav-idx">05</span>Kompetensi</a></li>
+          <li><a href="#kontak" class="nav-link" data-section="kontak"><span class="nav-idx">06</span>Kontak</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Ubah tema tampilan" title="Ubah tema terang atau gelap">
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="assets/CV-Diki-Septiadi.pdf" download="CV-Diki-Septiadi.pdf" class="btn btn-outline btn-sm header-print-btn" data-action="download-cv">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>Unduh CV</span>
+        </a>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Menu navigasi seluler" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="mono-label">Navigasi Profil</span>
+      <button type="button" class="icon-btn" id="drawer-close" aria-label="Tutup menu navigasi">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <nav class="drawer-nav">
+      <a href="#profil" class="drawer-link"><span class="nav-idx">01</span><span>Ringkasan Profil</span></a>
+      <a href="#pengalaman" class="drawer-link"><span class="nav-idx">02</span><span>Pengalaman Kerja &amp; Organisasi</span></a>
+      <a href="#proyek" class="drawer-link"><span class="nav-idx">03</span><span>Proyek IoT &amp; Pencapaian</span></a>
+      <a href="#sertifikasi" class="drawer-link"><span class="nav-idx">04</span><span>Sertifikasi &amp; Pendidikan</span></a>
+      <a href="#kompetensi" class="drawer-link"><span class="nav-idx">05</span><span>Kompetensi Inti</span></a>
+      <a href="#kontak" class="drawer-link"><span class="nav-idx">06</span><span>Kontak &amp; Rekrutmen</span></a>
+    </nav>
+    <div class="drawer-footer">
+      <a href="assets/CV-Diki-Septiadi.pdf" download="CV-Diki-Septiadi.pdf" class="btn btn-primary btn-block" data-action="download-cv">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+          <polyline points="7 10 12 15 17 10"></polyline>
+          <line x1="12" y1="15" x2="12" y2="3"></line>
+        </svg>
+        <span>Unduh CV 1 Halaman (PDF)</span>
+      </a>
+      <div class="drawer-meta">
+        <span>dikyseptiadi5@gmail.com</span>
+        <span>+62 895-6101-16068</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main id="konten-utama">
+    <!-- SECTION 01: PROFIL / HERO DOSSIER -->
+    <section class="hero-section" id="profil" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="dossier-topbar">
+          <div class="availability-tag">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Siap Bergabung Segera &middot; Tersedia Penuh Waktu</span>
+          </div>
+          <div class="dossier-ref mono-label">PROFIL KANDIDAT &middot; BANDAR LAMPUNG, ID</div>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Sarjana Sistem Komputer &middot; Institut Informatika dan Bisnis Darmajaya</p>
+            <h1 class="hero-title" id="hero-title">Diki Septiadi</h1>
+            <p class="hero-subtitle">
+              Lulusan S1 Sistem Komputer dengan <strong>IPK 3,81 / 4,00</strong> dan sertifikasi <strong>Teknisi Madya Jaringan Komputer (LSP)</strong>, siap berkontribusi di bidang IT Support, Jaringan, Internet of Things (IoT), dan Administrasi Operasional.
+            </p>
+            <p class="hero-narrative">
+              Memiliki pengalaman langsung dalam administrasi logistik, operasional lapangan, kepemimpinan komunikasi organisasi, serta pendampingan digitalisasi UMKM. Terbiasa bekerja mengikuti prosedur (SOP) dan target, teliti dalam pengelolaan data, cepat beradaptasi, serta siap memberi kontribusi nyata baik secara mandiri maupun dalam tim.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#kontak" class="btn btn-primary">
+                <span>Hubungi untuk Rekrutmen</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+              <a href="assets/CV-Diki-Septiadi.pdf" download="CV-Diki-Septiadi.pdf" class="btn btn-outline" data-action="download-cv">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Unduh CV (PDF)</span>
+              </a>
+              <button type="button" class="btn btn-outline" data-copy="dikyseptiadi5@gmail.com" data-copy-label="Email tersalin">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span class="copy-text">Salin Email</span>
+              </button>
+            </div>
+
+            <!-- Key Verified Facts Strip -->
+            <dl class="metrics-strip" aria-label="Ringkasan kualifikasi utama">
+              <div class="metric-item">
+                <dt>Indeks Prestasi</dt>
+                <dd>
+                  <span class="metric-val">3,81 / 4,00</span>
+                  <span class="metric-sub">S1 Sistem Komputer</span>
+                </dd>
+              </div>
+              <div class="metric-item">
+                <dt>Sertifikasi LSP</dt>
+                <dd>
+                  <span class="metric-val">Teknisi Madya</span>
+                  <span class="metric-sub">Jaringan Komputer</span>
+                </dd>
+              </div>
+              <div class="metric-item">
+                <dt>Bahasa Inggris</dt>
+                <dd>
+                  <span class="metric-val">Skor 540</span>
+                  <span class="metric-sub">DEPT Darmajaya</span>
+                </dd>
+              </div>
+              <div class="metric-item">
+                <dt>Beasiswa Penuh</dt>
+                <dd>
+                  <span class="metric-val">KIP Kuliah</span>
+                  <span class="metric-sub">8 Semester Penuh</span>
+                </dd>
+              </div>
+            </dl>
+          </div>
+
+          <aside class="hero-portrait-col" aria-label="Foto formal dan ringkasan identitas">
+            <figure class="portrait-card">
+              <div class="portrait-header">
+                <div class="portrait-frame">
+                  <img
+                    src="assets/diki-portrait.jpg"
+                    alt="Foto formal Diki Septiadi mengenakan jas abu-abu gelap dan dasi hitam"
+                    width="630"
+                    height="710"
+                    fetchpriority="high"
+                  />
+                </div>
+                <div class="portrait-mobile-id">
+                  <span class="mono-label">RINGKASAN KANDIDAT</span>
+                  <strong class="portrait-mobile-name">Diki Septiadi</strong>
+                  <span class="portrait-mobile-sub">S1 Sistem Komputer &middot; IPK 3,81</span>
+                </div>
+              </div>
+              <figcaption class="portrait-caption">
+                <div class="caption-row">
+                  <span class="caption-label">Pendidikan</span>
+                  <span class="caption-val">S1 Sistem Komputer</span>
+                </div>
+                <div class="caption-row">
+                  <span class="caption-label">Institusi</span>
+                  <span class="caption-val">IIB Darmajaya (2022–2026)</span>
+                </div>
+                <div class="caption-row">
+                  <span class="caption-label">Domisili</span>
+                  <span class="caption-val">Bandar Lampung</span>
+                </div>
+                <div class="caption-row">
+                  <span class="caption-label">Target Posisi</span>
+                  <span class="caption-val">IT, Jaringan, IoT &amp; Admin</span>
+                </div>
+              </figcaption>
+            </figure>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02: PENGALAMAN KERJA, ORGANISASI & PRAKTIK LAPANGAN -->
+    <section class="section" id="pengalaman" aria-labelledby="pengalaman-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-meta">
+            <span class="section-num">02</span>
+            <span class="section-kicker">Rekam Jejak Profesional</span>
+          </div>
+          <div class="section-title-row">
+            <div>
+              <h2 class="section-title" id="pengalaman-heading">Pengalaman Kerja, Organisasi &amp; Praktik Lapangan</h2>
+              <p class="section-desc">Pengalaman relevan pada administrasi logistik, operasional layanan pelanggan, kepemimpinan komunikasi organisasi, hingga implementasi digitalisasi UMKM.</p>
+            </div>
+
+            <div class="filter-tabs" role="tablist" aria-label="Filter kategori pengalaman">
+              <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">Semua</button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="kerja">Kerja &amp; Lapangan</button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="organisasi">Organisasi</button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="praktik">Praktik &amp; Pengabdian</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="ledger-list" id="experience-list">
+          <!-- Item 1 -->
+          <article class="ledger-item reveal" data-category="praktik">
+            <div class="ledger-time">
+              <span class="mono-date">Jan 2026 &ndash; Feb 2026</span>
+              <span class="ledger-tag">Praktik &amp; Pengabdian</span>
+            </div>
+            <div class="ledger-body">
+              <div class="ledger-head">
+                <h3 class="ledger-role">Peserta PKPM &mdash; Pendampingan Digitalisasi UMKM</h3>
+                <p class="ledger-org">Desa Purwotani &middot; IIB Darmajaya <span class="ledger-loc">&mdash; Jati Agung, Lampung Selatan</span></p>
+              </div>
+              <p class="ledger-summary">
+                Melaksanakan program pengabdian masyarakat berfokus pada transformasi digital pelaku UMKM lokal agar memiliki kanal pemasaran dan sistem transaksi yang tertata.
+              </p>
+              <ul class="ledger-points">
+                <li>Menyusun pengelolaan akun media sosial dan materi konten promosi untuk memperluas jangkauan pasar pelaku usaha.</li>
+                <li>Mendampingi penataan identitas merek (<em>branding</em>) usaha guna meningkatkan daya saing dan kepercayaan pelanggan.</li>
+                <li>Memfasilitasi registrasi dan penerapan pembayaran non-tunai berbasis <strong>QRIS</strong> untuk mempercepat pencatatan transaksi.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Item 2 -->
+          <article class="ledger-item reveal" data-category="kerja">
+            <div class="ledger-time">
+              <span class="mono-date">Des 2025 &ndash; Sekarang</span>
+              <span class="ledger-tag">Paruh Waktu &middot; Fleksibel</span>
+            </div>
+            <div class="ledger-body">
+              <div class="ledger-head">
+                <h3 class="ledger-role">Mitra Operasional &amp; Layanan Pengantaran (Paruh Waktu)</h3>
+                <p class="ledger-org">ShopeeFood &middot; Kemitraan Independen <span class="ledger-loc">&mdash; Bandar Lampung</span></p>
+              </div>
+              <p class="ledger-summary">
+                Menjalankan aktivitas kemitraan operasional secara fleksibel di sela penyelesaian studi dan pencarian karier penuh waktu sebagai bentuk kemandirian serta konsistensi etos kerja, dengan fokus pada ketepatan waktu (<em>on-time delivery</em>), ketelitian pesanan, dan kualitas layanan pelanggan.
+              </p>
+              <ul class="ledger-points">
+                <li>Mengelola penjadwalan mandiri, efisiensi rute, serta pencapaian target harian secara disiplin guna menjaga keandalan layanan operasional.</li>
+                <li>Menjaga komunikasi yang profesional, ramah, dan solutif bersama pelanggan maupun mitra usaha (<em>merchant</em>) dalam dinamika lapangan.</li>
+                <li>Bersifat paruh waktu dan fleksibel tanpa ikatan kontrak tetap, sehingga <strong>siap bergabung penuh waktu segera</strong> sesuai kebutuhan perusahaan.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Item 3 -->
+          <article class="ledger-item reveal" data-category="organisasi">
+            <div class="ledger-time">
+              <span class="mono-date">2023 &ndash; 2024</span>
+              <span class="ledger-tag">Organisasi</span>
+            </div>
+            <div class="ledger-body">
+              <div class="ledger-head">
+                <h3 class="ledger-role">Kepala Bidang Hubungan Masyarakat (Humas)</h3>
+                <p class="ledger-org">HIMASTEKOM IIB Darmajaya <span class="ledger-loc">&mdash; Bandar Lampung</span></p>
+              </div>
+              <p class="ledger-summary">
+                Memimpin fungsi komunikasi dan publikasi Himpunan Mahasiswa Sistem Komputer sekaligus mengoordinasikan relasi lintas divisi serta pihak eksternal.
+              </p>
+              <ul class="ledger-points">
+                <li>Mengelola arus komunikasi resmi, koordinasi antar-divisi, serta hubungan kemasyarakatan untuk seluruh program kerja organisasi.</li>
+                <li>Mengarahkan penyusunan dan distribusi publikasi kegiatan secara akurat, rapi, dan tepat jadwal.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Item 4 -->
+          <article class="ledger-item reveal" data-category="kerja">
+            <div class="ledger-time">
+              <span class="mono-date">Jan 2021 &ndash; Nov 2021</span>
+              <span class="ledger-tag">Kerja &amp; Lapangan</span>
+            </div>
+            <div class="ledger-body">
+              <div class="ledger-head">
+                <h3 class="ledger-role">Staf Administrasi Penerimaan &amp; Pengiriman Paket</h3>
+                <p class="ledger-org">IJC Express <span class="ledger-loc">&mdash; Way Dadi, Sukarame, Bandar Lampung</span></p>
+              </div>
+              <p class="ledger-summary">
+                Menangani administrasi operasional harian cabang ekspedisi dengan fokus akurasi pencatatan logistik, pengarsipan dokumen, dan kelancaran layanan pelanggan.
+              </p>
+              <ul class="ledger-points">
+                <li>Melakukan input dan verifikasi data penerimaan serta pengiriman paket secara teliti untuk meminimalkan selisih pencatatan.</li>
+                <li>Menata pengarsipan dokumen operasional dan mendukung kelancaran proses administrasi harian cabang.</li>
+                <li>Melayani komunikasi dan kebutuhan informasi pelanggan terkait status pengiriman secara cepat dan bertanggung jawab.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Item 5 -->
+          <article class="ledger-item reveal" data-category="praktik">
+            <div class="ledger-time">
+              <span class="mono-date">Jul 2018 &ndash; Des 2018</span>
+              <span class="ledger-tag">Praktik &amp; Pengabdian</span>
+            </div>
+            <div class="ledger-body">
+              <div class="ledger-head">
+                <h3 class="ledger-role">Peserta Praktik Kerja Lapangan (PKL) &mdash; Dukungan IT &amp; Jaringan</h3>
+                <p class="ledger-org">Universitas Lampung (UNILA) <span class="ledger-loc">&mdash; Gedong Meneng, Rajabasa, Bandar Lampung</span></p>
+              </div>
+              <p class="ledger-summary">
+                Menjalankan praktik kerja lapangan selama 6 bulan sesuai kompetensi Teknik Komputer dan Jaringan di lingkungan operasional perguruan tinggi.
+              </p>
+              <ul class="ledger-points">
+                <li>Membantu pemeliharaan perangkat komputer, instalasi sistem operasi, serta dukungan teknis jaringan dasar mengikuti prosedur kerja instansi.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03: PROYEK UTAMA & PENCAPAIAN -->
+    <section class="section section-tinted" id="proyek" aria-labelledby="proyek-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-meta">
+            <span class="section-num">03</span>
+            <span class="section-kicker">Karya Teknis &amp; Pencapaian</span>
+          </div>
+          <h2 class="section-title" id="proyek-heading">Proyek Skripsi IoT &amp; Pencapaian Terpilih</h2>
+          <p class="section-desc">Bukti kemampuan perancangan sistem teknis secara menyeluruh (<em>end-to-end</em>), kedisiplinan akademik, serta pengalaman koordinasi tim berbasis target.</p>
+        </div>
+
+        <!-- Featured Engineering Case Study: Skripsi IoT -->
+        <article class="case-study reveal" aria-labelledby="skripsi-title">
+          <div class="case-header">
+            <div class="case-meta-row">
+              <span class="mono-pill">PROYEK SKRIPSI S1 &middot; APRIL 2026</span>
+              <span class="mono-label">INTERNET OF THINGS &middot; EMBEDDED SYSTEMS</span>
+            </div>
+            <h3 class="case-title" id="skripsi-title">
+              Perancangan Sistem Monitoring dan Kendali Pendingin Ruangan pada Gedung Bertingkat Berbasis IoT Menggunakan Web Server
+            </h3>
+            <p class="case-lead">
+              Merancang dan menguji solusi pemantauan suhu serta kendali pendingin ruangan secara terpusat untuk mendukung efisiensi operasional gedung bertingkat. Sistem mengintegrasikan sensor suhu, mikrokontroler <strong>ESP32</strong>, <strong>modul relay</strong>, dan antarmuka kontrol berbasis <strong>Web Server</strong>.
+            </p>
+          </div>
+
+          <div class="case-grid">
+            <div class="case-blueprint">
+              <div class="blueprint-head">
+                <span class="mono-label">ARSITEKTUR SISTEM &mdash; PILIH KOMPONEN UNTUK RINCIAN</span>
+              </div>
+
+              <!-- Responsive Native HTML/CSS Architecture Diagram -->
+              <div class="arch-board" role="group" aria-label="Diagram interaktif arsitektur sistem IoT pendingin ruangan">
+                <div class="arch-grid">
+                  <button type="button" class="arch-node is-selected" aria-pressed="true" data-node="sensor">
+                    <span class="arch-idx">01 &middot; INPUT</span>
+                    <span class="arch-name">Sensor Suhu</span>
+                    <span class="arch-sub">Akuisisi temperatur ruang</span>
+                  </button>
+
+                  <button type="button" class="arch-node" aria-pressed="false" data-node="esp32">
+                    <span class="arch-idx">02 &middot; KONTROLER</span>
+                    <span class="arch-name">ESP32 MCU</span>
+                    <span class="arch-sub">Logika &amp; konektivitas Wi-Fi</span>
+                  </button>
+
+                  <button type="button" class="arch-node" aria-pressed="false" data-node="webserver">
+                    <span class="arch-idx">03 &middot; ANTARMUKA</span>
+                    <span class="arch-name">Web Server</span>
+                    <span class="arch-sub">Monitoring &amp; kontrol jarak jauh</span>
+                  </button>
+
+                  <button type="button" class="arch-node" aria-pressed="false" data-node="relay">
+                    <span class="arch-idx">04 &middot; AKTUATOR</span>
+                    <span class="arch-name">Relay &amp; Unit AC</span>
+                    <span class="arch-sub">Switching daya pendingin</span>
+                  </button>
+                </div>
+
+                <div class="arch-flow-bar" aria-label="Alur data sistem">
+                  <span class="arch-flow-label">Alur Sistem:</span>
+                  <span class="arch-flow-chain">Sensor Suhu &rarr; ESP32 MCU &harr; Web Server (HTTP/Wi-Fi) &rarr; Modul Relay &amp; Unit AC</span>
+                </div>
+              </div>
+
+              <!-- Inspector Panel -->
+              <div class="schematic-inspector" id="schematic-inspector" aria-live="polite">
+                <div class="inspector-tag mono-label" id="inspector-tag">KOMPONEN 01 &middot; AKUISISI DATA</div>
+                <h4 class="inspector-title" id="inspector-title">Sensor Suhu Ruangan</h4>
+                <p class="inspector-desc" id="inspector-desc">
+                  Membaca perubahan temperatur pada setiap zona ruangan gedung bertingkat secara berkala, lalu mengirimkan sinyal data ke mikrokontroler ESP32 sebagai dasar pemantauan dan keputusan kendali pendingin.
+                </p>
+              </div>
+            </div>
+
+            <div class="case-details">
+              <div class="detail-block">
+                <h4 class="detail-heading">Kontribusi &amp; Ruang Lingkup Teknis</h4>
+                <ul class="ledger-points">
+                  <li>Merancang rangkaian perangkat keras yang mengintegrasikan sensor suhu, mikrokontroler ESP32, dan modul relay.</li>
+                  <li>Menyusun pemrograman mikrokontroler untuk pembacaan data suhu secara <em>real-time</em> serta eksekusi kendali daya.</li>
+                  <li>Mengintegrasikan komunikasi jaringan berbasis Web Server agar pengawasan dan kontrol dapat dilakukan melalui peramban web.</li>
+                  <li>Melakukan pengujian stabilitas koneksi, akurasi respons aktuator, serta evaluasi keandalan sistem secara menyeluruh.</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4 class="detail-heading">Perangkat &amp; Teknologi</h4>
+                <ul class="spec-tags">
+                  <li>ESP32</li>
+                  <li>Sensor Suhu</li>
+                  <li>Modul Relay</li>
+                  <li>Web Server</li>
+                  <li>Jaringan Wi-Fi / LAN</li>
+                  <li>Pemrograman Mikrokontroler</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Secondary Achievements Grid -->
+        <div class="achievements-grid">
+          <article class="achievement-card reveal">
+            <div class="ach-head">
+              <span class="mono-date">Maret 2024</span>
+              <span class="ledger-tag">Koordinasi Tim &amp; Strategi</span>
+            </div>
+            <h3 class="ach-title">Koordinator Pengelolaan Sumber Daya &amp; Tim &mdash; Komunitas Toram Online</h3>
+            <p class="ach-desc">
+              Mengelola operasi pengumpulan dan distribusi sumber daya berskala besar bersama anggota komunitas secara terstruktur. Menyusun perencanaan target, membagi peran kerja tim, serta mengoordinasikan kolaborasi lintas anggota untuk mencapai target operasional bersama secara efektif.
+            </p>
+            <div class="ach-takeaway">
+              <span class="mono-label">Nilai Kerja Relevan</span>
+              <span>Manajemen Sumber Daya, Koordinasi Tim, Perencanaan Strategi, Negosiasi, dan Problem Solving.</span>
+            </div>
+          </article>
+
+          <article class="achievement-card reveal">
+            <div class="ach-head">
+              <span class="mono-date">September 2022 &ndash; 2026</span>
+              <span class="ledger-tag">Prestasi Akademik &amp; Beasiswa</span>
+            </div>
+            <h3 class="ach-title">Penerima Beasiswa Kartu Indonesia Pintar (KIP) Kuliah</h3>
+            <p class="ach-desc">
+              Terpilih sebagai penerima bantuan pendidikan penuh KIP Kuliah dari Kemendikbudristek selama menempuh jenjang S1 di IIB Darmajaya. Menjaga konsistensi, integritas, dan disiplin studi selama 8 semester penuh hingga lulus dengan IPK 3,81 / 4,00.
+            </p>
+            <div class="ach-takeaway">
+              <span class="mono-label">Penyelenggara Program</span>
+              <span>Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi (Kemendikbudristek).</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04: SERTIFIKASI, PELATIHAN & PENDIDIKAN -->
+    <section class="section" id="sertifikasi" aria-labelledby="sertifikasi-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-meta">
+            <span class="section-num">04</span>
+            <span class="section-kicker">Kredensial &amp; Latar Akademik</span>
+          </div>
+          <h2 class="section-title" id="sertifikasi-heading">Sertifikasi Resmi, Pelatihan &amp; Pendidikan</h2>
+          <p class="section-desc">Validasi kompetensi resmi dari Lembaga Sertifikasi Profesi, lembaga bahasa, pusat karier, serta pendidikan formal bidang teknik komputer dan jaringan.</p>
+        </div>
+
+        <div class="credentials-layout">
+          <!-- Certifications & Trainings -->
+          <div class="cred-col">
+            <h3 class="subsection-title">Sertifikasi &amp; Pelatihan Terverifikasi</h3>
+            <div class="cred-list">
+              <!-- Cert 1 -->
+              <article class="cred-item reveal">
+                <div class="cred-card-main">
+                  <div class="cred-content">
+                    <div class="cred-top">
+                      <span class="mono-date">27 Juli 2026</span>
+                      <span class="cred-code">No. LSP-DJ/0016/11/2026</span>
+                    </div>
+                    <h4 class="cred-title">Teknisi Madya Jaringan Komputer</h4>
+                    <p class="cred-issuer">LSP IIB Darmajaya &middot; Bidang Teknologi Informasi dan Komunikasi</p>
+                  </div>
+
+                  <button
+                    type="button"
+                    class="cred-thumb-btn"
+                    data-cert-open="lsp-jaringan"
+                    aria-label="Lihat pratinjau sertifikat Teknisi Madya Jaringan Komputer"
+                  >
+                    <img
+                      src="assets/certificates/cert-lsp-jaringan.jpg"
+                      alt="Sertifikat Teknisi Madya Jaringan Komputer LSP IIB Darmajaya atas nama Diki Septiadi"
+                      loading="lazy"
+                      width="2451"
+                      height="1710"
+                    />
+                    <span class="cred-thumb-overlay" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        <line x1="11" y1="8" x2="11" y2="14"></line>
+                        <line x1="8" y1="11" x2="14" y2="11"></line>
+                      </svg>
+                    </span>
+                  </button>
+                </div>
+
+                <div class="cred-footer-actions">
+                  <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="cert-detail-1">
+                    <span>Lihat ruang lingkup kompetensi</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                  </button>
+                  <button type="button" class="cred-view-link" data-cert-open="lsp-jaringan">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                      <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                    <span>Lihat Sertifikat</span>
+                  </button>
+                </div>
+
+                <div class="accordion-panel" id="cert-detail-1" hidden>
+                  <p>Mencakup perancangan topologi jaringan, konfigurasi perangkat jaringan, pengelolaan pengalamatan IP, penerapan keamanan dasar, serta penanganan kendala jaringan operasional harian. Diterbitkan oleh LSP IIB Darmajaya dan dilengkapi kode QR verifikasi keaslian.</p>
+                </div>
+              </article>
+
+              <!-- Cert 2 -->
+              <article class="cred-item reveal">
+                <div class="cred-card-main">
+                  <div class="cred-content">
+                    <div class="cred-top">
+                      <span class="mono-date">10 Jul 2026 &ndash; 10 Jul 2027</span>
+                      <span class="cred-code cred-code-accent">Skor 540</span>
+                    </div>
+                    <h4 class="cred-title">Darmajaya English Proficiency Test (DEPT)</h4>
+                    <p class="cred-issuer">Darmajaya Language Center &middot; Certificate of Achievement</p>
+                  </div>
+
+                  <button
+                    type="button"
+                    class="cred-thumb-btn"
+                    data-cert-open="dept-540"
+                    aria-label="Lihat pratinjau sertifikat Darmajaya English Proficiency Test skor 540"
+                  >
+                    <img
+                      src="assets/certificates/cert-dept-540.jpg"
+                      alt="Sertifikat Darmajaya English Proficiency Test (DEPT) skor 540 atas nama Diki Septiadi"
+                      loading="lazy"
+                      width="2429"
+                      height="1726"
+                    />
+                    <span class="cred-thumb-overlay" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        <line x1="11" y1="8" x2="11" y2="14"></line>
+                        <line x1="8" y1="11" x2="14" y2="11"></line>
+                      </svg>
+                    </span>
+                  </button>
+                </div>
+
+                <dl class="dept-score-strip" aria-label="Rincian nilai Darmajaya English Proficiency Test">
+                  <div class="dept-score-cell">
+                    <dt>Listening</dt>
+                    <dd>57</dd>
+                  </div>
+                  <div class="dept-score-cell">
+                    <dt>Structure</dt>
+                    <dd>53</dd>
+                  </div>
+                  <div class="dept-score-cell">
+                    <dt>Reading</dt>
+                    <dd>52</dd>
+                  </div>
+                  <div class="dept-score-cell dept-score-total">
+                    <dt>Total</dt>
+                    <dd>540</dd>
+                  </div>
+                </dl>
+
+                <div class="cred-footer-actions">
+                  <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="cert-detail-2">
+                    <span>Lihat keterangan sertifikasi</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                  </button>
+                  <button type="button" class="cred-view-link" data-cert-open="dept-540">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                      <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                    <span>Lihat Sertifikat</span>
+                  </button>
+                </div>
+
+                <div class="accordion-panel" id="cert-detail-2" hidden>
+                  <p>Sertifikasi kemampuan Bahasa Inggris resmi dari Darmajaya Language Center (ID Peserta 2211060012, ujian pertama, berlaku 1 tahun hingga 10 Juli 2027) dengan rincian Listening Comprehension 57, Structure &amp; Written Expression 53, dan Reading Comprehension 52 (Total 540). Mendukung pemahaman dokumentasi teknis, manual perangkat, serta komunikasi tertulis profesional.</p>
+                </div>
+              </article>
+
+              <!-- Cert 3 -->
+              <article class="cred-item reveal">
+                <div class="cred-card-main">
+                  <div class="cred-content">
+                    <div class="cred-top">
+                      <span class="mono-date">28 &ndash; 30 Juli 2026</span>
+                      <span class="cred-code">SRT.070/DMJ/WR.NA/UPT.ICCA/VII-26</span>
+                    </div>
+                    <h4 class="cred-title">Pelatihan Softskill &amp; Pembekalan Dunia Kerja</h4>
+                    <p class="cred-issuer">Career Center IIB Darmajaya &middot; Periode 2 Tahun 2026</p>
+                  </div>
+
+                  <button
+                    type="button"
+                    class="cred-thumb-btn"
+                    data-cert-open="softskill-2026"
+                    aria-label="Lihat pratinjau sertifikat Pelatihan Softskill dan Pembekalan Dunia Kerja"
+                  >
+                    <img
+                      src="assets/certificates/cert-softskill-2026.jpg"
+                      alt="Sertifikat Pelatihan Softskill dan Pembekalan Dunia Kerja Career Center Darmajaya atas nama Diki Septiadi"
+                      loading="lazy"
+                      width="2436"
+                      height="1721"
+                    />
+                    <span class="cred-thumb-overlay" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        <line x1="11" y1="8" x2="11" y2="14"></line>
+                        <line x1="8" y1="11" x2="14" y2="11"></line>
+                      </svg>
+                    </span>
+                  </button>
+                </div>
+
+                <div class="cred-footer-actions">
+                  <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="cert-detail-3">
+                    <span>Lihat materi pembekalan</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                  </button>
+                  <button type="button" class="cred-view-link" data-cert-open="softskill-2026">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                      <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                    <span>Lihat Sertifikat</span>
+                  </button>
+                </div>
+
+                <div class="accordion-panel" id="cert-detail-3" hidden>
+                  <p>Pembekalan komunikasi profesional, etika lingkungan kerja, penyampaian gagasan secara terstruktur, serta simulasi wawancara kerja (<em>mock interview</em>). Disahkan oleh Wakil Rektor III Institut Informatika dan Bisnis Darmajaya.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Formal Education -->
+          <div class="edu-col">
+            <h3 class="subsection-title">Pendidikan Formal</h3>
+            <div class="edu-list">
+              <article class="edu-card reveal">
+                <div class="edu-top">
+                  <span class="mono-date">2022 &ndash; 2026</span>
+                  <span class="edu-gpa">IPK 3,81 / 4,00</span>
+                </div>
+                <h4 class="edu-school">Institut Informatika dan Bisnis (IIB) Darmajaya</h4>
+                <p class="edu-degree">Sarjana (S1) &middot; Program Studi Sistem Komputer</p>
+                <p class="edu-loc">Kedaton, Kota Bandar Lampung, Lampung</p>
+                <p class="edu-desc">
+                  Fokus keilmuan pada sistem komputer, perangkat keras dan lunak, pemrograman, jaringan komputer, sistem digital, mikrokontroler, serta pengembangan sistem berbasis Internet of Things (IoT).
+                </p>
+              </article>
+
+              <article class="edu-card reveal">
+                <div class="edu-top">
+                  <span class="mono-date">2017 &ndash; 2020</span>
+                  <span class="edu-badge">Kejuruan TKJ</span>
+                </div>
+                <h4 class="edu-school">SMK Negeri 1 Bandar Lampung</h4>
+                <p class="edu-degree">Jurusan Teknik Komputer dan Jaringan (TKJ)</p>
+                <p class="edu-loc">Bandar Lampung, Lampung</p>
+                <p class="edu-desc">
+                  Fokus praktik pada perakitan dan pemeliharaan komputer, instalasi sistem operasi, konfigurasi jaringan lokal (LAN), serta troubleshooting perangkat komputer dan jaringan.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05: KOMPETENSI INTI (COMPACT 3-PER-ROW GRID INSIDE EACH BOX) -->
+    <section class="section section-tinted" id="kompetensi" aria-labelledby="kompetensi-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-meta">
+            <span class="section-num">05</span>
+            <span class="section-kicker">Kapabilitas Inti</span>
+          </div>
+          <h2 class="section-title" id="kompetensi-heading">Kompetensi Inti &amp; Kemampuan Bahasa</h2>
+          <p class="section-desc">Ringkasan keahlian teknis, administrasi, komunikasi, dan karakter kerja yang relevan dengan kebutuhan operasional perusahaan.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-group reveal">
+            <div class="skill-group-head">
+              <span class="mono-label">01</span>
+              <h3>Teknis &amp; IT</h3>
+            </div>
+            <ul class="skill-list">
+              <li>Jaringan LAN/IP</li>
+              <li>Troubleshooting PC</li>
+              <li>Instalasi Sistem</li>
+              <li>Perawatan Hardware</li>
+              <li>Sistem IoT</li>
+              <li>Mikrokontroler ESP32</li>
+              <li>Dasar Pemrograman</li>
+              <li>Pemanfaatan AI</li>
+              <li>Microsoft Office</li>
+            </ul>
+          </article>
+
+          <article class="skill-group reveal">
+            <div class="skill-group-head">
+              <span class="mono-label">02</span>
+              <h3>Administrasi &amp; Operasional</h3>
+            </div>
+            <ul class="skill-list">
+              <li>Input &amp; Olah Data</li>
+              <li>Pengarsipan Dokumen</li>
+              <li>Word &amp; Excel</li>
+              <li>Operasional Harian</li>
+              <li>Layanan Pelanggan</li>
+              <li>Digitalisasi &amp; QRIS</li>
+            </ul>
+          </article>
+
+          <article class="skill-group reveal">
+            <div class="skill-group-head">
+              <span class="mono-label">03</span>
+              <h3>Komunikasi &amp; Tim</h3>
+            </div>
+            <ul class="skill-list">
+              <li>Komunikasi Efektif</li>
+              <li>Kerja Sama Tim</li>
+              <li>Koordinasi Divisi</li>
+              <li>Public Speaking</li>
+              <li>Negosiasi Dasar</li>
+              <li>Manajemen Konflik</li>
+            </ul>
+          </article>
+
+          <article class="skill-group reveal">
+            <div class="skill-group-head">
+              <span class="mono-label">04</span>
+              <h3>Etos Kerja &amp; Karakter</h3>
+            </div>
+            <ul class="skill-list">
+              <li>Problem Solving</li>
+              <li>Teliti &amp; Akurat</li>
+              <li>Disiplin SOP</li>
+              <li>Manajemen Waktu</li>
+              <li>Cepat Beradaptasi</li>
+              <li>Orientasi Target</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Languages Bar -->
+        <div class="language-strip reveal" aria-label="Kemampuan bahasa">
+          <div class="lang-head">
+            <span class="mono-label">KEMAMPUAN BAHASA</span>
+          </div>
+          <div class="lang-items">
+            <div class="lang-item">
+              <div class="lang-copy">
+                <h3 class="lang-name">Bahasa Indonesia</h3>
+                <p class="lang-note">Komunikasi profesional, korespondensi bisnis, dan penyusunan dokumen kerja.</p>
+              </div>
+              <span class="lang-level">Profesional Mahir</span>
+            </div>
+            <div class="lang-item">
+              <div class="lang-copy">
+                <h3 class="lang-name">Bahasa Inggris</h3>
+                <p class="lang-note">Tersertifikasi Darmajaya English Proficiency Test (DEPT) skor total 540 &mdash; Listening 57, Structure 53, Reading 52 (berlaku s.d. Juli 2027).</p>
+              </div>
+              <span class="lang-level">Menengah &middot; DEPT 540</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 06: KONTAK & RECRUITER INQUIRY -->
+    <section class="section" id="kontak" aria-labelledby="kontak-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-meta">
+            <span class="section-num">06</span>
+            <span class="section-kicker">Korespondensi &amp; Rekrutmen</span>
+          </div>
+          <h2 class="section-title" id="kontak-heading">Hubungi Diki Septiadi</h2>
+          <p class="section-desc">Terbuka untuk proses seleksi kerja penuh waktu pada posisi IT Support, Teknisi Jaringan, IoT Junior, Staf Administrasi, maupun Operasional.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Direct Contact Channels -->
+          <div class="contact-channels reveal">
+            <div class="channel-card">
+              <div class="channel-label mono-label">SURAT ELEKTRONIK</div>
+              <a href="mailto:dikyseptiadi5@gmail.com" class="channel-value">dikyseptiadi5@gmail.com</a>
+              <div class="channel-actions">
+                <a href="mailto:dikyseptiadi5@gmail.com?subject=Undangan%20Wawancara%20%E2%80%94%20Diki%20Septiadi" class="btn btn-outline btn-sm">Buka Aplikasi Email</a>
+                <button type="button" class="btn btn-outline btn-sm" data-copy="dikyseptiadi5@gmail.com" data-copy-label="Email tersalin">
+                  <span class="copy-text">Salin Alamat</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="channel-card">
+              <div class="channel-label mono-label">TELEPON &amp; WHATSAPP</div>
+              <a href="tel:+62895610116068" class="channel-value">+62 895-6101-16068</a>
+              <div class="channel-actions">
+                <a href="https://wa.me/62895610116068?text=Halo%20Diki%20Septiadi%2C%20kami%20ingin%20menghubungi%20Anda%20terkait%20proses%20rekrutmen." target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Kirim WhatsApp</a>
+                <button type="button" class="btn btn-outline btn-sm" data-copy="+62895610116068" data-copy-label="Nomor tersalin">
+                  <span class="copy-text">Salin Nomor</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="channel-card">
+              <div class="channel-label mono-label">DOMISILI &amp; KESIAPAN KERJA</div>
+              <p class="channel-static">Bandar Lampung, Lampung, Indonesia</p>
+              <p class="channel-note">Siap mengikuti tahapan wawancara daring maupun luring, serta bersedia beradaptasi cepat dengan standar dan budaya kerja perusahaan.</p>
+            </div>
+          </div>
+
+          <!-- Quick Message Composer -->
+          <div class="composer-card reveal">
+            <h3 class="composer-title">Kirim Undangan / Pesan Rekrutmen</h3>
+            <p class="composer-desc">Isi informasi singkat berikut untuk langsung menyiapkan pesan formal melalui WhatsApp atau Email Anda.</p>
+
+            <form id="contact-composer" class="composer-form" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="recruiter-name">Nama / Perusahaan</label>
+                  <input type="text" id="recruiter-name" name="name" placeholder="Contoh: Tim HRD PT Maju Bersama" autocomplete="organization" required />
+                </div>
+                <div class="form-field">
+                  <label for="recruiter-role">Posisi yang Ditawarkan</label>
+                  <input type="text" id="recruiter-role" name="role" placeholder="Contoh: IT Support / Staff Admin" required />
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="recruiter-message">Pesan Singkat</label>
+                <textarea id="recruiter-message" name="message" rows="4" placeholder="Tuliskan jadwal wawancara atau informasi singkat terkait posisi yang tersedia..." required></textarea>
+              </div>
+
+              <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+
+              <div class="composer-actions">
+                <button type="submit" class="btn btn-primary" data-channel="whatsapp">
+                  <span>Kirim via WhatsApp</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </button>
+                <button type="button" class="btn btn-outline" id="send-email-btn" data-channel="email">
+                  <span>Kirim via Email</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <img src="assets/logo-ds.svg" alt="" width="24" height="24" class="footer-logo" aria-hidden="true" />
+        <span class="footer-name">Diki Septiadi</span>
+        <span class="footer-sep" aria-hidden="true">/</span>
+        <span class="footer-sub">Portofolio Profesional &middot; S1 Sistem Komputer</span>
+      </div>
+      <div class="footer-right">
+        <a href="assets/CV-Diki-Septiadi.pdf" target="_blank" rel="noopener noreferrer" class="footer-link-btn">Pratinjau CV (1 Hal)</a>
+        <a href="assets/CV-Diki-Septiadi.pdf" download="CV-Diki-Septiadi.pdf" class="footer-link-btn" data-action="download-cv">Unduh CV (PDF)</a>
+        <a href="#profil" class="footer-link-btn">Kembali ke Atas</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Quick Action Dock -->
+  <div class="mobile-dock" aria-label="Tindakan cepat">
+    <a href="https://wa.me/62895610116068" target="_blank" rel="noopener noreferrer" class="dock-item">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+      </svg>
+      <span>WhatsApp</span>
+    </a>
+    <a href="mailto:dikyseptiadi5@gmail.com" class="dock-item">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+        <polyline points="22,6 12,13 2,6"></polyline>
+      </svg>
+      <span>Email</span>
+    </a>
+    <a href="assets/CV-Diki-Septiadi.pdf" download="CV-Diki-Septiadi.pdf" class="dock-item dock-primary" data-action="download-cv">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+        <polyline points="7 10 12 15 17 10"></polyline>
+        <line x1="12" y1="15" x2="12" y2="3"></line>
+      </svg>
+      <span>Unduh CV</span>
+    </a>
+  </div>
+
+  <!-- Certificate Lightbox Modal -->
+  <div class="cert-modal" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title" hidden>
+    <div class="cert-modal-backdrop" data-cert-close></div>
+    <div class="cert-modal-dialog" role="document">
+      <div class="cert-modal-head">
+        <div class="cert-modal-meta">
+          <span class="mono-label" id="cert-modal-badge">SERTIFIKAT TERVERIFIKASI</span>
+          <h3 class="cert-modal-title" id="cert-modal-title">Pratinjau Sertifikat</h3>
+          <p class="cert-modal-sub" id="cert-modal-sub"></p>
+        </div>
+        <button type="button" class="icon-btn cert-modal-close" id="cert-modal-close" data-cert-close aria-label="Tutup pratinjau sertifikat">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="cert-modal-stage">
+        <img id="cert-modal-img" src="" alt="" />
+      </div>
+
+      <div class="cert-modal-foot">
+        <div class="cert-modal-nav">
+          <button type="button" class="btn btn-outline btn-sm" id="cert-prev-btn" aria-label="Sertifikat sebelumnya">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+            <span>Sebelumnya</span>
+          </button>
+          <span class="mono-label cert-modal-counter" id="cert-modal-counter">1 / 3</span>
+          <button type="button" class="btn btn-outline btn-sm" id="cert-next-btn" aria-label="Sertifikat berikutnya">
+            <span>Berikutnya</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+        <div class="cert-modal-links">
+          <a id="cert-modal-open-img" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+            <span>Buka Gambar Penuh</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Subtle Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

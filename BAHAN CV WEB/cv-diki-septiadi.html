@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV — Diki Septiadi | S1 Sistem Komputer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    :root {
+      --paper: #FFFFFF;
+      --paper-warm: #F7F5F0;
+      --paper-subtle: #EFECE5;
+      --ink: #161614;
+      --ink-secondary: #3E3B35;
+      --ink-muted: #68635B;
+      --border: #DDD8CE;
+      --border-strong: #C5BEB0;
+      --accent: #8B1E22;
+      --accent-soft: #F5E9E9;
+      --green: #22583F;
+      --font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif;
+      --font-mono: 'JetBrains Mono', Consolas, monospace;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 210mm;
+      height: 297mm;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 7.75pt;
+      line-height: 1.35;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+      overflow: hidden;
+    }
+
+    .cv-sheet {
+      width: 210mm;
+      height: 297mm;
+      display: flex;
+      flex-direction: column;
+      background: var(--paper);
+      position: relative;
+    }
+
+    /* Top Crimson Architectural Bar */
+    .top-rule {
+      height: 2.8mm;
+      background: linear-gradient(90deg, var(--ink) 0%, var(--ink) 74%, var(--accent) 74%, var(--accent) 100%);
+      flex-shrink: 0;
+    }
+
+    /* Executive Header */
+    .cv-header {
+      background: var(--paper-warm);
+      border-bottom: 1px solid var(--border-strong);
+      padding: 4.8mm 10mm 4.4mm;
+      display: grid;
+      grid-template-columns: 1fr 22.5mm;
+      gap: 6mm;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .header-identity {
+      min-width: 0;
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 3mm;
+      margin-bottom: 1.6mm;
+    }
+
+    .brand-left {
+      display: flex;
+      align-items: center;
+      gap: 2.6mm;
+    }
+
+    .brand-logo {
+      width: 7.8mm;
+      height: 7.8mm;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .brand-kicker {
+      font-family: var(--font-mono);
+      font-size: 6.5pt;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 1.3mm;
+      font-family: var(--font-mono);
+      font-size: 6pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--green);
+      background: #E8F3ED;
+      border: 1px solid #C2DFCF;
+      padding: 0.55mm 2mm;
+      border-radius: 2px;
+      white-space: nowrap;
+    }
+
+    .status-dot {
+      width: 1.4mm;
+      height: 1.4mm;
+      border-radius: 50%;
+      background: var(--green);
+    }
+
+    .cv-name {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 20.5pt;
+      font-weight: 600;
+      line-height: 1.04;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+
+    .cv-headline {
+      margin: 1.2mm 0 2.4mm;
+      font-size: 8.4pt;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      line-height: 1.3;
+    }
+
+    .contact-bar {
+      display: flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      gap: 4.5mm;
+      font-size: 7.35pt;
+      color: var(--ink);
+    }
+
+    .contact-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 1.4mm;
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    .contact-item svg {
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .portrait-box {
+      width: 22.5mm;
+      height: 27mm;
+      border-radius: 3px;
+      overflow: hidden;
+      border: 1.2px solid var(--border-strong);
+      background: var(--paper);
+      padding: 0.7mm;
+      box-shadow: 0 1px 4px rgba(22, 22, 20, 0.08);
+    }
+
+    .portrait-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 14%;
+      border-radius: 2px;
+      display: block;
+    }
+
+    /* Key Verified Metrics Strip */
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-bottom: 1px solid var(--border);
+      background: var(--paper);
+      padding: 0 10mm;
+      flex-shrink: 0;
+    }
+
+    .kpi-cell {
+      padding: 2.2mm 2.5mm;
+      border-right: 1px solid var(--border);
+    }
+
+    .kpi-cell:first-child {
+      padding-left: 0;
+    }
+
+    .kpi-cell:last-child {
+      border-right: none;
+      padding-right: 0;
+    }
+
+    .kpi-label {
+      font-family: var(--font-mono);
+      font-size: 5.8pt;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 0.4mm;
+    }
+
+    .kpi-val {
+      font-size: 8.6pt;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+
+    .kpi-val.accent {
+      color: var(--accent);
+    }
+
+    .kpi-sub {
+      font-size: 6.5pt;
+      color: var(--ink-muted);
+      margin-top: 0.35mm;
+      white-space: nowrap;
+    }
+
+    /* Main Two-Column Executive Grid */
+    .cv-body {
+      flex: 1 1 auto;
+      display: grid;
+      grid-template-columns: 122mm 1fr;
+      gap: 6mm;
+      padding: 4.4mm 10mm 3.6mm;
+      min-height: 0;
+    }
+
+    .col-main, .col-side {
+      display: flex;
+      flex-direction: column;
+      gap: 3.4mm;
+      min-width: 0;
+    }
+
+    .col-side {
+      border-left: 1px solid var(--border);
+      padding-left: 5.5mm;
+    }
+
+    /* Section Headings */
+    .sec-head {
+      display: flex;
+      align-items: center;
+      gap: 1.8mm;
+      padding-bottom: 1mm;
+      margin-bottom: 1.9mm;
+      border-bottom: 1px solid var(--ink);
+    }
+
+    .sec-num {
+      font-family: var(--font-mono);
+      font-size: 6.3pt;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .sec-title {
+      margin: 0;
+      font-family: var(--font-mono);
+      font-size: 7.1pt;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    /* Summary */
+    .summary-text {
+      margin: 0;
+      font-size: 7.65pt;
+      color: var(--ink-secondary);
+      line-height: 1.4;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+    }
+
+    .summary-text strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Experience Items */
+    .exp-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2.5mm;
+    }
+
+    .exp-item {
+      padding-bottom: 2.2mm;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .exp-item:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .exp-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 2.5mm;
+    }
+
+    .exp-role {
+      margin: 0;
+      font-size: 8.2pt;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.22;
+    }
+
+    .exp-date {
+      font-family: var(--font-mono);
+      font-size: 6.5pt;
+      font-weight: 500;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .exp-org-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.8mm;
+      margin: 0.5mm 0 1.1mm;
+    }
+
+    .exp-org {
+      font-size: 7.35pt;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .exp-loc {
+      font-size: 7.1pt;
+      color: var(--ink-muted);
+    }
+
+    .exp-tag {
+      font-family: var(--font-mono);
+      font-size: 5.7pt;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-secondary);
+      background: var(--paper-warm);
+      border: 1px solid var(--border);
+      padding: 0.2mm 1.4mm;
+      border-radius: 2px;
+    }
+
+    .exp-bullets {
+      margin: 0;
+      padding-left: 3.5mm;
+      font-size: 7.45pt;
+      color: var(--ink-secondary);
+      line-height: 1.36;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+    }
+
+    .exp-bullets li {
+      margin-bottom: 0.5mm;
+    }
+
+    .exp-bullets li:last-child {
+      margin-bottom: 0;
+    }
+
+    .exp-bullets strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Featured Project Box */
+    .project-card {
+      background: var(--paper-warm);
+      border: 1px solid var(--border);
+      border-left: 2.5px solid var(--accent);
+      border-radius: 2px;
+      padding: 2.4mm 3mm;
+    }
+
+    .project-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.7mm;
+    }
+
+    .project-kicker {
+      font-family: var(--font-mono);
+      font-size: 6pt;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .project-title {
+      margin: 0 0 1mm;
+      font-size: 8pt;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.26;
+    }
+
+    .project-desc {
+      margin: 0 0 1.5mm;
+      font-size: 7.35pt;
+      color: var(--ink-secondary);
+      line-height: 1.36;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.1mm;
+    }
+
+    .chip {
+      font-family: var(--font-mono);
+      font-size: 6pt;
+      font-weight: 500;
+      color: var(--ink);
+      background: var(--paper);
+      border: 1px solid var(--border-strong);
+      padding: 0.35mm 1.5mm;
+      border-radius: 2px;
+    }
+
+    /* Sidebar Cards */
+    .side-item {
+      margin-bottom: 2mm;
+    }
+
+    .side-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .side-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1.5mm;
+    }
+
+    .side-title {
+      margin: 0;
+      font-size: 7.75pt;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.24;
+    }
+
+    .side-date {
+      font-family: var(--font-mono);
+      font-size: 6.2pt;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .side-sub {
+      margin: 0.4mm 0 0;
+      font-size: 7.1pt;
+      color: var(--ink-secondary);
+      line-height: 1.32;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+    }
+
+    .side-code {
+      display: inline-block;
+      margin-top: 0.65mm;
+      font-family: var(--font-mono);
+      font-size: 5.9pt;
+      font-weight: 500;
+      color: var(--ink);
+      background: var(--paper-warm);
+      border: 1px solid var(--border);
+      padding: 0.25mm 1.3mm;
+      border-radius: 2px;
+    }
+
+    .side-code.accent {
+      color: var(--accent);
+      background: var(--accent-soft);
+      border-color: #E2BFC0;
+    }
+
+    .dept-mini {
+      margin-top: 0.9mm;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border: 1px solid var(--border);
+      border-radius: 2px;
+      overflow: hidden;
+      background: var(--paper-warm);
+    }
+
+    .dept-mini div {
+      text-align: center;
+      padding: 0.65mm 0.4mm;
+      border-right: 1px solid var(--border);
+    }
+
+    .dept-mini div:last-child {
+      border-right: none;
+      background: var(--accent-soft);
+    }
+
+    .dept-mini span {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 5.2pt;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .dept-mini strong {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 6.9pt;
+      color: var(--ink);
+    }
+
+    .dept-mini div:last-child span,
+    .dept-mini div:last-child strong {
+      color: var(--accent);
+    }
+
+    /* Skills Groups */
+    .skill-cat {
+      margin-bottom: 1.7mm;
+    }
+
+    .skill-cat:last-child {
+      margin-bottom: 0;
+    }
+
+    .skill-cat-title {
+      font-family: var(--font-mono);
+      font-size: 6pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 0.85mm;
+    }
+
+    .skill-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.95mm;
+    }
+
+    .skill-pill {
+      font-size: 6.75pt;
+      font-weight: 500;
+      color: var(--ink);
+      background: var(--paper-warm);
+      border: 1px solid var(--border);
+      padding: 0.38mm 1.5mm;
+      border-radius: 2px;
+      line-height: 1.22;
+    }
+
+    /* Language Rows */
+    .lang-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.9mm 0;
+      border-bottom: 1px dashed var(--border);
+      font-size: 7.3pt;
+    }
+
+    .lang-row:last-of-type {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .lang-row strong {
+      color: var(--ink);
+    }
+
+    .lang-badge {
+      font-family: var(--font-mono);
+      font-size: 6.1pt;
+      color: var(--ink-secondary);
+      background: var(--paper-warm);
+      border: 1px solid var(--border);
+      padding: 0.25mm 1.4mm;
+      border-radius: 2px;
+    }
+
+    /* Footer */
+    .cv-footer {
+      border-top: 1px solid var(--border);
+      background: var(--paper-warm);
+      padding: 2.1mm 10mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 6.1pt;
+      color: var(--ink-muted);
+      flex-shrink: 0;
+    }
+
+    .cv-footer strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <article class="cv-sheet">
+    <div class="top-rule"></div>
+
+    <!-- EXECUTIVE MASTHEAD -->
+    <header class="cv-header">
+      <div class="header-identity">
+        <div class="brand-row">
+          <div class="brand-left">
+            <img class="brand-logo" src="assets/logo-ds.svg" alt="Logo DS" />
+            <span class="brand-kicker">Curriculum Vitae &middot; S1 Sistem Komputer &middot; IIB Darmajaya</span>
+          </div>
+          <span class="status-pill">
+            <span class="status-dot"></span>
+            <span>Siap Bergabung Penuh Waktu</span>
+          </span>
+        </div>
+        <h1 class="cv-name">Diki Septiadi</h1>
+        <p class="cv-headline">
+          IT Support &middot; Teknisi Jaringan Komputer (LSP) &middot; Internet of Things (IoT) &middot; Administrasi &amp; Operasional
+        </p>
+        <div class="contact-bar">
+          <a class="contact-item" href="mailto:dikyseptiadi5@gmail.com">
+            <svg width="10.5" height="10.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            <span>dikyseptiadi5@gmail.com</span>
+          </a>
+          <a class="contact-item" href="tel:+62895610116068">
+            <svg width="10.5" height="10.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span>+62 895-6101-16068</span>
+          </a>
+          <span class="contact-item">
+            <svg width="10.5" height="10.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <span>Bandar Lampung, Lampung</span>
+          </span>
+        </div>
+      </div>
+
+      <div class="portrait-box">
+        <img src="assets/diki-portrait.jpg" alt="Foto Formal Diki Septiadi" />
+      </div>
+    </header>
+
+    <!-- VERIFIED METRICS STRIP -->
+    <section class="kpi-strip" aria-label="Ringkasan kualifikasi utama">
+      <div class="kpi-cell">
+        <div class="kpi-label">Indeks Prestasi</div>
+        <div class="kpi-val accent">3,81 / 4,00</div>
+        <div class="kpi-sub">S1 Sistem Komputer (2022&ndash;2026)</div>
+      </div>
+      <div class="kpi-cell">
+        <div class="kpi-label">Sertifikasi Profesi</div>
+        <div class="kpi-val">Teknisi Madya</div>
+        <div class="kpi-sub">Jaringan Komputer &middot; LSP Darmajaya</div>
+      </div>
+      <div class="kpi-cell">
+        <div class="kpi-label">Bahasa Inggris</div>
+        <div class="kpi-val">DEPT Skor 540</div>
+        <div class="kpi-sub">L 57 &middot; S 53 &middot; R 52 (s.d. Jul 2027)</div>
+      </div>
+      <div class="kpi-cell">
+        <div class="kpi-label">Prestasi Akademik</div>
+        <div class="kpi-val">Beasiswa KIP</div>
+        <div class="kpi-sub">8 Semester Penuh &middot; Kemendikbudristek</div>
+      </div>
+    </section>
+
+    <!-- TWO-COLUMN BODY -->
+    <main class="cv-body">
+      <!-- LEFT COLUMN -->
+      <div class="col-main">
+        <!-- 01 PROFILE -->
+        <section>
+          <div class="sec-head">
+            <span class="sec-num">01</span>
+            <h2 class="sec-title">Ringkasan Profesional</h2>
+          </div>
+          <p class="summary-text">
+            Lulusan <strong>S1 Sistem Komputer IIB Darmajaya (IPK 3,81/4,00)</strong> dengan sertifikasi <strong>Teknisi Madya Jaringan Komputer (LSP)</strong> dan skor Bahasa Inggris <strong>DEPT 540</strong>. Berpengalaman dalam administrasi logistik, pemeliharaan perangkat IT &amp; jaringan, pengembangan sistem <strong>IoT berbasis ESP32 &amp; Web Server</strong>, digitalisasi UMKM, serta kepemimpinan komunikasi organisasi. Disiplin SOP, teliti data, cepat beradaptasi, dan <strong>siap bergabung penuh waktu segera</strong> pada posisi IT Support, Jaringan, IoT, Administrasi, maupun Operasional.
+          </p>
+        </section>
+
+        <!-- 02 EXPERIENCE -->
+        <section>
+          <div class="sec-head">
+            <span class="sec-num">02</span>
+            <h2 class="sec-title">Pengalaman Kerja, Praktik &amp; Organisasi</h2>
+          </div>
+          <div class="exp-list">
+            <div class="exp-item">
+              <div class="exp-top">
+                <h3 class="exp-role">Peserta PKPM &mdash; Pendampingan Digitalisasi UMKM</h3>
+                <span class="exp-date">Jan 2026 &ndash; Feb 2026</span>
+              </div>
+              <div class="exp-org-row">
+                <span class="exp-org">Desa Purwotani &middot; IIB Darmajaya</span>
+                <span class="exp-loc">&mdash; Lampung Selatan</span>
+              </div>
+              <ul class="exp-bullets">
+                <li>Mendampingi penataan <em>branding</em> usaha, pengelolaan media sosial, dan materi promosi untuk memperluas pasar UMKM lokal.</li>
+                <li>Memfasilitasi registrasi serta penerapan pembayaran non-tunai berbasis <strong>QRIS</strong> guna menertibkan pencatatan transaksi.</li>
+              </ul>
+            </div>
+
+            <div class="exp-item">
+              <div class="exp-top">
+                <h3 class="exp-role">Mitra Operasional &amp; Layanan Pengantaran (Paruh Waktu)</h3>
+                <span class="exp-date">Des 2025 &ndash; Sekarang</span>
+              </div>
+              <div class="exp-org-row">
+                <span class="exp-org">ShopeeFood &middot; Kemitraan Independen</span>
+                <span class="exp-tag">Paruh Waktu &middot; Fleksibel</span>
+              </div>
+              <ul class="exp-bullets">
+                <li>Aktivitas paruh waktu fleksibel tanpa ikatan kontrak tetap (<strong>siap bergabung penuh waktu segera</strong>) sebagai bentuk kemandirian dan etos kerja.</li>
+                <li>Mengelola penjadwalan mandiri, efisiensi rute harian, ketepatan waktu (<em>on-time delivery</em>), serta komunikasi profesional bersama pelanggan dan <em>merchant</em>.</li>
+              </ul>
+            </div>
+
+            <div class="exp-item">
+              <div class="exp-top">
+                <h3 class="exp-role">Kepala Bidang Hubungan Masyarakat (Humas)</h3>
+                <span class="exp-date">2023 &ndash; 2024</span>
+              </div>
+              <div class="exp-org-row">
+                <span class="exp-org">HIMASTEKOM IIB Darmajaya</span>
+                <span class="exp-loc">&mdash; Bandar Lampung</span>
+              </div>
+              <ul class="exp-bullets">
+                <li>Memimpin arus komunikasi resmi, koordinasi lintas divisi, serta relasi eksternal untuk seluruh program kerja himpunan mahasiswa.</li>
+                <li>Mengarahkan penyusunan dan distribusi publikasi kegiatan organisasi secara akurat, rapi, dan tepat jadwal.</li>
+              </ul>
+            </div>
+
+            <div class="exp-item">
+              <div class="exp-top">
+                <h3 class="exp-role">Staf Administrasi Penerimaan &amp; Pengiriman Paket</h3>
+                <span class="exp-date">Jan 2021 &ndash; Nov 2021</span>
+              </div>
+              <div class="exp-org-row">
+                <span class="exp-org">IJC Express</span>
+                <span class="exp-loc">&mdash; Bandar Lampung</span>
+              </div>
+              <ul class="exp-bullets">
+                <li>Melakukan input dan verifikasi data penerimaan serta pengiriman paket secara teliti untuk meminimalkan selisih pencatatan logistik.</li>
+                <li>Menata pengarsipan dokumen operasional harian cabang serta melayani informasi status pengiriman pelanggan secara cepat dan solutif.</li>
+              </ul>
+            </div>
+
+            <div class="exp-item">
+              <div class="exp-top">
+                <h3 class="exp-role">Peserta PKL &mdash; Dukungan IT &amp; Jaringan</h3>
+                <span class="exp-date">Jul 2018 &ndash; Des 2018</span>
+              </div>
+              <div class="exp-org-row">
+                <span class="exp-org">Universitas Lampung (UNILA)</span>
+                <span class="exp-loc">&mdash; Bandar Lampung</span>
+              </div>
+              <ul class="exp-bullets">
+                <li>Membantu pemeliharaan komputer, instalasi sistem operasi, dan dukungan troubleshooting jaringan dasar sesuai prosedur instansi.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- 03 CAPSTONE PROJECT -->
+        <section>
+          <div class="sec-head">
+            <span class="sec-num">03</span>
+            <h2 class="sec-title">Proyek Teknis Utama (Skripsi S1)</h2>
+          </div>
+          <div class="project-card">
+            <div class="project-meta">
+              <span class="project-kicker">Internet of Things &middot; Embedded Systems</span>
+              <span class="exp-date">April 2026</span>
+            </div>
+            <h3 class="project-title">
+              Sistem Monitoring &amp; Kendali Pendingin Ruangan Gedung Bertingkat Berbasis IoT Menggunakan Web Server
+            </h3>
+            <p class="project-desc">
+              Merancang rangkaian perangkat keras &amp; lunak berbasis <strong>Sensor Suhu</strong>, mikrokontroler <strong>ESP32</strong>, <strong>Modul Relay</strong>, dan <strong>Web Server</strong> untuk pemantauan temperatur <em>real-time</em> serta kendali daya AC jarak jauh melalui peramban web; melaksanakan uji stabilitas koneksi jaringan dan akurasi aktuator.
+            </p>
+            <div class="tag-row">
+              <span class="chip">ESP32 MCU</span>
+              <span class="chip">Sensor Suhu</span>
+              <span class="chip">Modul Relay</span>
+              <span class="chip">Web Server HTTP</span>
+              <span class="chip">Wi-Fi / LAN</span>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- RIGHT SIDEBAR -->
+      <aside class="col-side">
+        <!-- 04 EDUCATION -->
+        <section>
+          <div class="sec-head">
+            <span class="sec-num">04</span>
+            <h2 class="sec-title">Pendidikan Formal</h2>
+          </div>
+          <div class="side-item">
+            <div class="side-top">
+              <h3 class="side-title">IIB Darmajaya</h3>
+              <span class="side-date">2022 &ndash; 2026</span>
+            </div>
+            <p class="side-sub">Sarjana (S1) Sistem Komputer &middot; Bandar Lampung</p>
+            <span class="side-code accent">IPK 3,81 / 4,00 &middot; Beasiswa KIP Kuliah</span>
+          </div>
+          <div class="side-item">
+            <div class="side-top">
+              <h3 class="side-title">SMK Negeri 1 Bandar Lampung</h3>
+              <span class="side-date">2017 &ndash; 2020</span>
+            </div>
+            <p class="side-sub">Teknik Komputer dan Jaringan (TKJ) &mdash; perakitan PC, instalasi OS, jaringan LAN, &amp; troubleshooting.</p>
+          </div>
+        </section>
+
+        <!-- 05 CERTIFICATIONS -->
+        <section>
+          <div class="sec-head">
+            <span class="sec-num">05</span>
+            <h2 class="sec-title">Sertifikasi Terverifikasi</h2>
+          </div>
+          <div class="side-item">
+            <div class="side-top">
+              <h3 class="side-title">Teknisi Madya Jaringan Komputer</h3>
+              <span class="side-date">27 Jul 2026</span>
+            </div>
+            <p class="side-sub">LSP IIB Darmajaya &middot; Bidang TIK</p>
+            <span class="side-code">No. LSP-DJ/0016/11/2026</span>
+          </div>
+
+          <div class="side-item">
+            <div class="side-top">
+              <h3 class="side-title">Darmajaya English Proficiency (DEPT)</h3>
+              <span class="side-date">2026 &ndash; 2027</span>
+            </div>
+            <p class="side-sub">Darmajaya Language Center &middot; Berlaku s.d. 10 Jul 2027</p>
+            <div class="dept-mini" aria-label="Rincian nilai DEPT">
+              <div><span>List.</span><strong>57</strong></div>
+              <div><span>Struct.</span><strong>53</strong></div>
+              <div><span>Read.</span><strong>52</strong></div>
+              <div><span>Total</span><strong>540</strong></div>
+            </div>
+          </div>
+
+          <div class="side-item">
+            <div class="side-top">
+              <h3 class="side-title">Softskill &amp; Pembekalan Dunia Kerja</h3>
+              <span class="side-date">28&ndash;30 Jul 2026</span>
+            </div>
+            <p class="side-sub">Career Center IIB Darmajaya &middot; Periode 2</p>
+            <span class="side-code">SRT.070/DMJ/WR.NA/UPT.ICCA/VII-26</span>
+          </div>
+        </section>
+
+        <!-- 06 CORE SKILLS -->
+        <section>
+          <div class="sec-head">
+            <span class="sec-num">06</span>
+            <h2 class="sec-title">Kompetensi Inti</h2>
+          </div>
+          <div class="skill-cat">
+            <div class="skill-cat-title">Teknis &amp; IT</div>
+            <div class="skill-pills">
+              <span class="skill-pill">Jaringan LAN/IP</span>
+              <span class="skill-pill">Troubleshooting PC</span>
+              <span class="skill-pill">Instalasi OS</span>
+              <span class="skill-pill">Hardware PC</span>
+              <span class="skill-pill">IoT &amp; ESP32</span>
+              <span class="skill-pill">Dasar Pemrograman</span>
+              <span class="skill-pill">Pemanfaatan AI</span>
+            </div>
+          </div>
+          <div class="skill-cat">
+            <div class="skill-cat-title">Administrasi &amp; Operasional</div>
+            <div class="skill-pills">
+              <span class="skill-pill">MS Word &amp; Excel</span>
+              <span class="skill-pill">Input &amp; Olah Data</span>
+              <span class="skill-pill">Pengarsipan Dokumen</span>
+              <span class="skill-pill">Layanan Pelanggan</span>
+              <span class="skill-pill">Digitalisasi &amp; QRIS</span>
+            </div>
+          </div>
+          <div class="skill-cat">
+            <div class="skill-cat-title">Komunikasi &amp; Etos Kerja</div>
+            <div class="skill-pills">
+              <span class="skill-pill">Disiplin SOP</span>
+              <span class="skill-pill">Problem Solving</span>
+              <span class="skill-pill">Teliti &amp; Akurat</span>
+              <span class="skill-pill">Kerja Sama Tim</span>
+              <span class="skill-pill">Manajemen Waktu</span>
+              <span class="skill-pill">Orientasi Target</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 07 LANGUAGES & ACHIEVEMENT -->
+        <section>
+          <div class="sec-head">
+            <span class="sec-num">07</span>
+            <h2 class="sec-title">Bahasa &amp; Pencapaian Lain</h2>
+          </div>
+          <div class="lang-row">
+            <strong>Bahasa Indonesia</strong>
+            <span class="lang-badge">Profesional Mahir</span>
+          </div>
+          <div class="lang-row">
+            <strong>Bahasa Inggris</strong>
+            <span class="lang-badge">Menengah &middot; DEPT 540</span>
+          </div>
+          <div class="side-item" style="margin-top: 1.6mm;">
+            <div class="side-top">
+              <h3 class="side-title">Koordinator Sumber Daya &amp; Tim</h3>
+              <span class="side-date">Mar 2024</span>
+            </div>
+            <p class="side-sub">Komunitas Toram Online &mdash; perencanaan target, pembagian peran, negosiasi, &amp; koordinasi tim.</p>
+          </div>
+        </section>
+      </aside>
+    </main>
+
+    <!-- CRISP EXECUTIVE FOOTER -->
+    <footer class="cv-footer">
+      <span><strong>Diki Septiadi</strong> &middot; S1 Sistem Komputer &middot; Bandar Lampung</span>
+      <span>Seluruh data terverifikasi &middot; Siap bergabung penuh waktu</span>
+    </footer>
+  </article>
+</body>
+</html>
